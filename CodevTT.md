@@ -14,3 +14,5 @@ Les informations remontées par CodevTT permettent au chef de projet d'identifie
 Les statistiques aident à identifier les actions à entreprendre pour améliorer la productivité de l'équipe et permettront d'en mesurer l’efficacité à court/moyen/long terme.
 
 CodevTT est donc un outil de management en lien direct avec le développement, destiné à améliorer la réactivité et l’efficacité du processus de production.
+
+![codevTT_presentation.png](ftp.codevtt.org/www/codev/doc/fr/codevTT_presentation.png)
