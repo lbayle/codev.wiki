@@ -1,5 +1,3 @@
-## CodevTT
-Le suivi d'activité avec MantisBT
 
 ### Présentation
 CodevTT est un outil de gestion de projet, permettant un suivi détaillé de l'avancement des projets et des d'activités de l'équipe.
