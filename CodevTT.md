@@ -15,4 +15,4 @@ Les statistiques aident à identifier les actions à entreprendre pour améliore
 
 CodevTT est donc un outil de management en lien direct avec le développement, destiné à améliorer la réactivité et l’efficacité du processus de production.
 
-![codevTT_presentation.png](ftp.codevtt.org/www/codev/doc/fr/codevTT_presentation.png)
+![codevTT_presentation.png](http://codevtt.org/codev/doc/fr/codevTT_presentation.png)
