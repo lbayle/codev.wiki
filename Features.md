@@ -1,4 +1,4 @@
-CodevTT provides multiples 'domains' (per project, team, user, contract, ...).  
+CodevTT provides multiples 'domains', or views (per project, team, user, contract, ...).  
 For each of which, plugins will display information.
 
 Plugin|Desc|Type
