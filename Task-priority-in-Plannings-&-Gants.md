@@ -1,4 +1,4 @@
-Planning and Gantt will will order the tasks considering the following criteria :
+Planning and Gantt will order the tasks considering the following criteria :
 ### 1) ‘Constrains’ / ‘Constrained by’ relationship
 If task_A constrains task_B, then task_A has higher priority
 
